@@ -38,22 +38,22 @@ Total: **106,768** lines of code across **660** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 5,401 · **Forks**: 639 · **Open issues**: 658 · **Contributors**: 135
+- **Stars**: 5,405 · **Forks**: 641 · **Open issues**: 659 · **Contributors**: 135
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 332 · **Open PRs**: 2 · **Closed issues**: 412 · **Open issues**: 246 · **Commits**: 8140
+- **Releases**: 9 · **Merged PRs**: 332 · **Open PRs**: 3 · **Closed issues**: 439 · **Open issues**: 220 · **Commits**: 8140
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 1 | 43 | 0 | 13 | 4 | 0 |
-| last60d | 2026-10-07 | 2 | 63 | 0 | 18 | 7 | 0 |
-| 90d | 2026-09-07 | 3 | 79 | 0 | 34 | 10 | 0 |
-| last180d | 2026-06-09 | 4 | 127 | 2 | 52 | 15 | 0 |
-| 360d | 2025-12-11 | 7 | 214 | 2 | 95 | 27 | 0 |
-| last720d | 2024-12-16 | 9 | 249 | 2 | 139 | 71 | 704 |
+| 30d | 2026-11-08 | 1 | 41 | 1 | 14 | 4 | 114 |
+| last60d | 2026-10-09 | 2 | 61 | 1 | 18 | 7 | 134 |
+| 90d | 2026-09-09 | 3 | 77 | 1 | 33 | 10 | 160 |
+| last180d | 2026-06-11 | 4 | 124 | 3 | 54 | 14 | 449 |
+| 360d | 2025-12-13 | 7 | 214 | 3 | 98 | 25 | 647 |
+| last720d | 2024-12-18 | 9 | 249 | 3 | 151 | 60 | 702 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for rsync lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T08:04:49Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:39:23Z._
