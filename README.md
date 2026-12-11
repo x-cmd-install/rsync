@@ -14,12 +14,12 @@ x install rsync
 
 ## Code insight
 
-Total: **106,768** lines of code across **660** files in the top 5 languages.
+Total: **107,116** lines of code across **665** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| C | 54,307 | 9,709 | 7,477 | 107 |
-| Python | 39,194 | 1,088 | 6,584 | 481 |
+| C | 54,394 | 9,710 | 7,483 | 109 |
+| Python | 39,455 | 1,091 | 6,615 | 484 |
 | Html | 4,906 | 124 | 551 | 37 |
 | CHeader | 4,250 | 2,539 | 873 | 33 |
 | AssemblyGAS | 857 | 27 | 26 | 2 |
@@ -33,27 +33,27 @@ Total: **106,768** lines of code across **660** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v3.2.8` (2026-11-15)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-11
 - **Assets in release**: 2
 
 ## Popularity
 
-- **Stars**: 5,413 · **Forks**: 641 · **Open issues**: 660 · **Contributors**: 135
+- **Stars**: 5,417 · **Forks**: 641 · **Open issues**: 660 · **Contributors**: 135
 
 ## Totals (cumulative)
 
-- **Releases**: 9 · **Merged PRs**: 332 · **Open PRs**: 3 · **Closed issues**: 439 · **Open issues**: 221 · **Commits**: 8140
+- **Releases**: 9 · **Merged PRs**: 333 · **Open PRs**: 2 · **Closed issues**: 439 · **Open issues**: 221 · **Commits**: 8141
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 1 | 38 | 1 | 11 | 3 | 114 |
-| last60d | 2026-10-11 | 2 | 59 | 1 | 18 | 8 | 134 |
-| 90d | 2026-09-11 | 3 | 77 | 1 | 33 | 11 | 160 |
-| last180d | 2026-06-13 | 4 | 120 | 2 | 53 | 15 | 449 |
-| 360d | 2025-12-15 | 7 | 213 | 3 | 97 | 26 | 647 |
-| last720d | 2024-12-20 | 9 | 249 | 3 | 150 | 61 | 702 |
+| 30d | 2026-11-11 | 1 | 38 | 0 | 11 | 3 | 115 |
+| last60d | 2026-10-12 | 2 | 60 | 0 | 18 | 7 | 135 |
+| 90d | 2026-09-12 | 3 | 78 | 0 | 33 | 11 | 161 |
+| last180d | 2026-06-14 | 4 | 120 | 1 | 53 | 15 | 450 |
+| 360d | 2025-12-16 | 7 | 214 | 2 | 97 | 26 | 648 |
+| last720d | 2024-12-21 | 9 | 250 | 2 | 150 | 61 | 703 |
 
 ## Release assets
 
@@ -71,4 +71,4 @@ Install metadata for rsync lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:39:10Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:41:37Z._
