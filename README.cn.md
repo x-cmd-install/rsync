@@ -38,7 +38,7 @@ x install rsync
 
 ## 流行度
 
-- **Star**: 5,417 · **Fork**: 641 · **开放 issue**: 660 · **贡献者**: 135
+- **Star**: 5,419 · **Fork**: 641 · **开放 issue**: 660 · **贡献者**: 135
 
 ## 累计统计
 
@@ -48,12 +48,12 @@ x install rsync
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 38 | 0 | 11 | 3 | 115 |
-| last60d | 2026-10-12 | 2 | 60 | 0 | 18 | 7 | 135 |
-| 90d | 2026-09-12 | 3 | 78 | 0 | 33 | 11 | 161 |
-| last180d | 2026-06-14 | 4 | 120 | 1 | 53 | 15 | 450 |
-| 360d | 2025-12-16 | 7 | 214 | 2 | 97 | 26 | 648 |
-| last720d | 2024-12-21 | 9 | 250 | 2 | 150 | 61 | 703 |
+| 30d | 2026-11-12 | 1 | 37 | 0 | 11 | 3 | 115 |
+| last60d | 2026-10-13 | 2 | 57 | 0 | 17 | 7 | 135 |
+| 90d | 2026-09-13 | 3 | 78 | 0 | 33 | 10 | 161 |
+| last180d | 2026-06-15 | 4 | 118 | 1 | 53 | 15 | 450 |
+| 360d | 2025-12-17 | 7 | 214 | 2 | 97 | 26 | 648 |
+| last720d | 2024-12-22 | 9 | 250 | 2 | 150 | 61 | 703 |
 
 ## Release 资产
 
@@ -61,6 +61,25 @@ x install rsync
 |------|-----:|----------|
 | [rsync-3.5.2.tar.gz](https://github.com/RsyncProject/rsync/releases/download/v3.5.2/rsync-3.5.2.tar.gz) | 1.9 MiB | `native/unknown` |
 | [rsync-3.5.2.tar.gz.asc](https://github.com/RsyncProject/rsync/releases/download/v3.5.2/rsync-3.5.2.tar.gz.asc) | 273 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/rsync) 上共有 **364** 个发行版报告此项目。**102** 个 ✅ 已是最新上游版本，**181** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `3.5.2` | ✅ latest |
+| Debian 14 | `3.5.2` | ✅ latest |
+| Debian 13 | `3.5.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.5.2` | ✅ latest |
+| Ubuntu 24.04 LTS | `3.2.8` | ⚠️ outdated |
+| Arch | `3.5.2` | ✅ latest |
+| Homebrew | `3.5.2` | ✅ latest |
+| Fedora rawhide | `3.5.2` | ✅ latest |
+| Nix unstable | `3.5.2` | ✅ latest |
+| Void | `3.5.2` | ✅ latest |
+| Alpine edge | `3.5.2` | ✅ latest |
+| openSUSE Tumbleweed | `3.5.2` | ✅ latest |
 
 ## 改进这些数据
 
@@ -71,4 +90,4 @@ rsync 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261211.yml` · 2026-12-11T15:41:38Z._
+_数据快照: `data/card/261212.yml` · 2026-12-12T15:02:35Z._
