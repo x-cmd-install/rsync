@@ -38,22 +38,22 @@ x install rsync
 
 ## 流行度
 
-- **Star**: 5,450 · **Fork**: 642 · **开放 issue**: 665 · **贡献者**: 137
+- **Star**: 5,451 · **Fork**: 644 · **开放 issue**: 665 · **贡献者**: 137
 
 ## 累计统计
 
-- **发布数**: 9 · **已合并 PR**: 351 · **开放 PR**: 3 · **已关闭 issue**: 542 · **开放 issue**: 123 · **提交数**: 8169
+- **发布数**: 9 · **已合并 PR**: 351 · **开放 PR**: 4 · **已关闭 issue**: 542 · **开放 issue**: 123 · **提交数**: 8169
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 35 | 1 | 9 | 4 | 55 |
-| last60d | 2026-10-28 | 2 | 67 | 1 | 20 | 8 | 153 |
-| 90d | 2026-09-28 | 2 | 87 | 1 | 30 | 10 | 175 |
-| last180d | 2026-06-30 | 4 | 133 | 2 | 60 | 12 | 408 |
-| 360d | 2026-01-01 | 7 | 230 | 3 | 107 | 19 | 669 |
-| last720d | 2025-01-06 | 9 | 268 | 3 | 180 | 34 | 731 |
+| 30d | 2026-11-28 | 0 | 33 | 2 | 9 | 4 | 51 |
+| last60d | 2026-10-29 | 2 | 67 | 2 | 20 | 8 | 149 |
+| 90d | 2026-09-29 | 2 | 85 | 2 | 29 | 10 | 173 |
+| last180d | 2026-07-01 | 4 | 133 | 3 | 60 | 12 | 378 |
+| 360d | 2026-01-02 | 7 | 230 | 4 | 107 | 19 | 669 |
+| last720d | 2025-01-07 | 9 | 268 | 4 | 178 | 34 | 731 |
 
 ## Release 资产
 
@@ -61,6 +61,25 @@ x install rsync
 |------|-----:|----------|
 | [rsync-3.5.2.tar.gz](https://github.com/RsyncProject/rsync/releases/download/v3.5.2/rsync-3.5.2.tar.gz) | 1.9 MiB | `native/unknown` |
 | [rsync-3.5.2.tar.gz.asc](https://github.com/RsyncProject/rsync/releases/download/v3.5.2/rsync-3.5.2.tar.gz.asc) | 273 B | `other` |
+
+## 发行版状态
+
+在 [repology.org](https://repology.org/project/rsync) 上共有 **365** 个发行版报告此项目。**104** 个 ✅ 已是最新上游版本，**178** 个 ⚠️ 使用旧版本。
+
+| 发行版 | 版本 | 状态 |
+|--------|------|------|
+| Debian unstable | `3.5.2` | ✅ latest |
+| Debian 14 | `3.5.2` | ✅ latest |
+| Debian 13 | `3.5.0` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `3.5.2` | ✅ latest |
+| Ubuntu 24.04 LTS | `3.2.8` | ⚠️ outdated |
+| Arch | `3.5.2` | ✅ latest |
+| Homebrew | `3.5.2` | ✅ latest |
+| Fedora rawhide | `3.5.2` | ✅ latest |
+| Nix unstable | `3.5.2` | ✅ latest |
+| Void | `3.5.2` | ✅ latest |
+| Alpine edge | `3.5.2` | ✅ latest |
+| openSUSE Tumbleweed | `3.5.2` | ✅ latest |
 
 ## 改进这些数据
 
@@ -71,4 +90,4 @@ rsync 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:24:21Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:17:57Z._
