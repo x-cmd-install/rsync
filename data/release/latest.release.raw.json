@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1886267,
       "digest": "sha256:5e7bf581746e89bceb8f07ee0737e8e507ce8502a939354a24da1411c4dc8446",
-      "download_count": 398,
+      "download_count": 859,
       "created_at": "2026-12-28T19:09:43Z",
       "updated_at": "2026-12-28T19:09:48Z",
       "browser_download_url": "https://github.com/RsyncProject/rsync/releases/download/v3.5.3/rsync-3.5.3.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:a07925999cd42bf1f587a22a118e6d998ac8d6d31c70ebdf81fe46892dbb15c2",
-      "download_count": 23,
+      "download_count": 45,
       "created_at": "2026-12-28T19:09:43Z",
       "updated_at": "2026-12-28T19:09:44Z",
       "browser_download_url": "https://github.com/RsyncProject/rsync/releases/download/v3.5.3/rsync-3.5.3.tar.gz.asc"
@@ -114,8 +114,8 @@
   "body": "This release fixes [CVE-2026-155834](https://www.cve.org/CVERecord?id=CVE-2026-155834), [CVE-2026-155835](https://www.cve.org/CVERecord?id=CVE-2026-155835) and many other bugs, including several which could lose data or stop a transfer. It also adds new options and transfer checksums. For details, see https://download.samba.org/pub/rsync/NEWS#3.5.3\n\nFull changelog: https://github.com/RsyncProject/rsync/compare/v3.5.2...v3.5.3\n",
   "reactions": {
     "url": "https://api.github.com/repos/RsyncProject/rsync/releases/501342918/reactions",
-    "total_count": 3,
-    "+1": 0,
+    "total_count": 4,
+    "+1": 1,
     "-1": 0,
     "laugh": 0,
     "hooray": 0,
