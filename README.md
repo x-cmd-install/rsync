@@ -48,12 +48,12 @@ Total: **109,781** lines of code across **688** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 2 | 32 | 4 | 10 | 6 | 59 |
-| last60d | 2026-10-31 | 4 | 68 | 4 | 22 | 10 | 158 |
-| 90d | 2026-10-01 | 4 | 86 | 4 | 29 | 12 | 182 |
-| last180d | 2026-07-03 | 6 | 136 | 5 | 62 | 14 | 387 |
-| 360d | 2026-01-04 | 9 | 233 | 6 | 109 | 21 | 678 |
-| last720d | 2025-01-09 | 11 | 271 | 6 | 180 | 37 | 740 |
+| 30d | 2026-12-01 | 2 | 30 | 4 | 10 | 6 | 59 |
+| last60d | 2026-11-01 | 4 | 68 | 4 | 22 | 10 | 158 |
+| 90d | 2026-10-02 | 4 | 86 | 4 | 29 | 12 | 182 |
+| last180d | 2026-07-04 | 6 | 136 | 5 | 62 | 14 | 387 |
+| 360d | 2026-01-05 | 9 | 233 | 6 | 109 | 21 | 678 |
+| last720d | 2025-01-10 | 11 | 271 | 6 | 179 | 36 | 740 |
 
 ## Release assets
 
@@ -61,25 +61,6 @@ Total: **109,781** lines of code across **688** files in the top 5 languages.
 |-------|-----:|--------|
 | [rsync-3.5.3.tar.gz](https://github.com/RsyncProject/rsync/releases/download/v3.5.3/rsync-3.5.3.tar.gz) | 1.8 MiB | `native/unknown` |
 | [rsync-3.5.3.tar.gz.asc](https://github.com/RsyncProject/rsync/releases/download/v3.5.3/rsync-3.5.3.tar.gz.asc) | 228 B | `other` |
-
-## Distribution status
-
-Reported by **367** distros on [repology.org](https://repology.org/project/rsync). **22** are ✅ on the latest upstream release, **261** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `3.5.2` | ⚠️ outdated |
-| Debian 14 | `3.5.2` | ⚠️ outdated |
-| Debian 13 | `3.5.0` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `3.4.1` | 🪦 legacy |
-| Ubuntu 24.04 LTS | `3.2.7` | 🪦 legacy |
-| Arch | `3.5.3` | ✅ latest |
-| Homebrew | `3.5.3` | ✅ latest |
-| Fedora rawhide | `3.5.2` | ⚠️ outdated |
-| Nix unstable | `3.5.2` | ⚠️ outdated |
-| Void | `3.5.2` | ⚠️ outdated |
-| Alpine edge | `3.5.2` | ⚠️ outdated |
-| openSUSE Tumbleweed | `3.5.2` | ⚠️ outdated |
 
 ## Improve this data
 
@@ -90,4 +71,4 @@ Install metadata for rsync lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:06:07Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:11:44Z._
