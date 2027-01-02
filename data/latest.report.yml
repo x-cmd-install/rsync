@@ -2,29 +2,29 @@ about:
   description: "An open source utility that provides fast incremental file transfer. It also has useful features for backup and restore operations among many other use cases."
   license: NOASSERTION
   homepage: https://rsync.samba.org
-  head: 850b9c9
+  head: 0fd40ba
   archived: false
   latestVersion: "v3.2.9"
   latestRelease: "v3.2.9"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T07:36:06Z
+  collectedAt: 2027-01-02T07:02:33Z
 timeline:
   created: 2020-05-25
-  lastCommit: 2027-01-01
+  lastCommit: 2027-01-02
   lastVersion: 2026-12-28
   lastRelease: 2026-12-28
   lastPrerelease: 
 popularity:
-  star: 5455
+  star: 5459
   watcher: 61
-  fork: 648
+  fork: 649
   release: 11
   contributor: 139
-  pullRequest: 491
-  issue: 673
+  pullRequest: 493
+  issue: 674
 language:
-  C: 2443870
-  Python: 1852901
+  C: 2443927
+  Python: 1853757
   HTML: 200900
   M4: 74093
   Shell: 35243
@@ -37,76 +37,76 @@ language:
   Awk: 5927
   Raku: 1612
   CSS: 714
-totalBytes: 4764274
+totalBytes: 4765187
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 2
-    mergedPR: 36
-    openPR: 6
-    closedIssue: 13
-    openIssue: 6
-    commit: 65
+    mergedPR: 37
+    openPR: 7
+    closedIssue: 12
+    openIssue: 7
+    commit: 66
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 4
-    mergedPR: 74
-    openPR: 6
+    mergedPR: 75
+    openPR: 7
     closedIssue: 25
-    openIssue: 10
-    commit: 164
+    openIssue: 11
+    commit: 165
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 4
-    mergedPR: 92
-    openPR: 6
+    mergedPR: 93
+    openPR: 7
     closedIssue: 32
-    openIssue: 12
-    commit: 188
+    openIssue: 13
+    commit: 189
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 6
     mergedPR: 142
-    openPR: 7
-    closedIssue: 65
-    openIssue: 14
-    commit: 393
+    openPR: 8
+    closedIssue: 64
+    openIssue: 15
+    commit: 394
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 9
-    mergedPR: 239
-    openPR: 8
-    closedIssue: 112
+    mergedPR: 240
+    openPR: 9
+    closedIssue: 111
     openIssue: 21
-    commit: 684
+    commit: 685
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 11
-    mergedPR: 277
-    openPR: 8
+    mergedPR: 278
+    openPR: 9
     closedIssue: 182
-    openIssue: 36
-    commit: 746
+    openIssue: 37
+    commit: 747
 total:
   release: 11
-  mergedPR: 360
-  openPR: 8
-  closedIssue: 547
+  mergedPR: 361
+  openPR: 9
+  closedIssue: 548
   openIssue: 126
-  commit: 8184
+  commit: 8185
 ---
 path: /home/runner/.x-repo/github.com/RsyncProject/rsync
-collectedAt: 2027-01-01T07:36:12Z
+collectedAt: 2027-01-02T07:02:40Z
 loc:
   C:
-    code: 56322
+    code: 56325
     comments: 9824
     blanks: 7649
     files: 115
   Python:
-    code: 40799
+    code: 40811
     comments: 1180
-    blanks: 6851
+    blanks: 6852
     files: 505
   Html:
     code: 5006
@@ -190,8 +190,8 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 10928
-    blanks: 3545
+    comments: 10931
+    blanks: 3546
     files: 12
   Text:
     code: 0
@@ -199,11 +199,11 @@ loc:
     blanks: 133
     files: 10
 total:
-  code: 110434
-  comments: 25721
-  blanks: 20174
+  code: 110449
+  comments: 25724
+  blanks: 20176
   files: 795
 ---
 
 ---
-{"id":501342918,"author":{"login":"steadytao","id":257921855,"node_id":"U_kgDOD1-TPw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOD-g7vs4d4eLG","tag_name":"v3.5.3","target_commitish":"master","name":"v3.5.3","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-28T19:04:54Z","updated_at":"2026-12-28T19:09:49Z","published_at":"2026-12-28T19:09:49Z","assets":[{"id":960356702,"node_id":"RA_kwDOD-g7vs45PeFe","name":"rsync-3.5.3.tar.gz","label":"","uploader":{"login":"steadytao","id":257921855,"node_id":"U_kgDOD1-TPw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":1886267,"digest":"sha256:5e7bf581746e89bceb8f07ee0737e8e507ce8502a939354a24da1411c4dc8446","download_count":1346,"created_at":"2026-12-28T19:09:43Z","updated_at":"2026-12-28T19:09:48Z"},{"id":960356696,"node_id":"RA_kwDOD-g7vs45PeFY","name":"rsync-3.5.3.tar.gz.asc","label":"","uploader":{"login":"steadytao","id":257921855,"node_id":"U_kgDOD1-TPw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":228,"digest":"sha256:a07925999cd42bf1f587a22a118e6d998ac8d6d31c70ebdf81fe46892dbb15c2","download_count":54,"created_at":"2026-12-28T19:09:43Z","updated_at":"2026-12-28T19:09:44Z"}],"body":"This release fixes [CVE-2026-155834](https://www.cve.org/CVERecord?id=CVE-2026-155834), [CVE-2026-155835](https://www.cve.org/CVERecord?id=CVE-2026-155835) and many other bugs, including several which could lose data or stop a transfer. It also adds new options and transfer checksums. For details, see https://download.samba.org/pub/rsync/NEWS#3.5.3\n\nFull changelog: https://github.com/RsyncProject/rsync/compare/v3.5.2...v3.5.3\n","reactions":{"total_count":4,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":3,"eyes":0}}
+{"id":501342918,"author":{"login":"steadytao","id":257921855,"node_id":"U_kgDOD1-TPw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"node_id":"RE_kwDOD-g7vs4d4eLG","tag_name":"v3.5.3","target_commitish":"master","name":"v3.5.3","draft":false,"immutable":false,"prerelease":false,"created_at":"2026-12-28T19:04:54Z","updated_at":"2026-12-28T19:09:49Z","published_at":"2026-12-28T19:09:49Z","assets":[{"id":960356702,"node_id":"RA_kwDOD-g7vs45PeFe","name":"rsync-3.5.3.tar.gz","label":"","uploader":{"login":"steadytao","id":257921855,"node_id":"U_kgDOD1-TPw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/x-gtar","state":"uploaded","size":1886267,"digest":"sha256:5e7bf581746e89bceb8f07ee0737e8e507ce8502a939354a24da1411c4dc8446","download_count":1589,"created_at":"2026-12-28T19:09:43Z","updated_at":"2026-12-28T19:09:48Z"},{"id":960356696,"node_id":"RA_kwDOD-g7vs45PeFY","name":"rsync-3.5.3.tar.gz.asc","label":"","uploader":{"login":"steadytao","id":257921855,"node_id":"U_kgDOD1-TPw","gravatar_id":"","type":"User","user_view_type":"public","site_admin":false},"content_type":"application/octet-stream","state":"uploaded","size":228,"digest":"sha256:a07925999cd42bf1f587a22a118e6d998ac8d6d31c70ebdf81fe46892dbb15c2","download_count":61,"created_at":"2026-12-28T19:09:43Z","updated_at":"2026-12-28T19:09:44Z"}],"body":"This release fixes [CVE-2026-155834](https://www.cve.org/CVERecord?id=CVE-2026-155834), [CVE-2026-155835](https://www.cve.org/CVERecord?id=CVE-2026-155835) and many other bugs, including several which could lose data or stop a transfer. It also adds new options and transfer checksums. For details, see https://download.samba.org/pub/rsync/NEWS#3.5.3\n\nFull changelog: https://github.com/RsyncProject/rsync/compare/v3.5.2...v3.5.3\n","reactions":{"total_count":4,"+1":1,"-1":0,"laugh":0,"hooray":0,"confused":0,"heart":0,"rocket":3,"eyes":0}}

@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 1886267,
       "digest": "sha256:5e7bf581746e89bceb8f07ee0737e8e507ce8502a939354a24da1411c4dc8446",
-      "download_count": 1346,
+      "download_count": 1589,
       "created_at": "2026-12-28T19:09:43Z",
       "updated_at": "2026-12-28T19:09:48Z",
       "browser_download_url": "https://github.com/RsyncProject/rsync/releases/download/v3.5.3/rsync-3.5.3.tar.gz"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 228,
       "digest": "sha256:a07925999cd42bf1f587a22a118e6d998ac8d6d31c70ebdf81fe46892dbb15c2",
-      "download_count": 54,
+      "download_count": 61,
       "created_at": "2026-12-28T19:09:43Z",
       "updated_at": "2026-12-28T19:09:44Z",
       "browser_download_url": "https://github.com/RsyncProject/rsync/releases/download/v3.5.3/rsync-3.5.3.tar.gz.asc"
